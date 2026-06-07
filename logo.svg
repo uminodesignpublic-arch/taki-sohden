@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 80">
+  <!-- Diamond outline -->
+  <polygon points="40,4 76,40 40,76 4,40" fill="none" stroke="#e2b52a" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Vertical center line -->
+  <line x1="40" y1="12" x2="40" y2="68" stroke="#e2b52a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Top horizontal crossbar -->
+  <line x1="26" y1="23" x2="54" y2="23" stroke="#e2b52a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Left upper diagonal (out) -->
+  <line x1="29" y1="23" x2="15" y2="44" stroke="#e2b52a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Right upper diagonal (out) -->
+  <line x1="51" y1="23" x2="65" y2="44" stroke="#e2b52a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Left lower diagonal (in) -->
+  <line x1="15" y1="44" x2="28" y2="60" stroke="#e2b52a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Right lower diagonal (in) -->
+  <line x1="65" y1="44" x2="52" y2="60" stroke="#e2b52a" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Text -->
+  <text x="90" y="51" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#e2b52a" letter-spacing="1.5">Taki-sohden</text>
+</svg>
